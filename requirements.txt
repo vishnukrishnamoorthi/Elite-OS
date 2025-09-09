@@ -1,0 +1,13 @@
+streamlit>=1.20.0
+transformers>=4.40.0
+accelerate>=0.21.0
+safetensors
+torch>=2.0.0
+torchvision
+Pillow
+rapidfuzz
+pandas
+openpyxl
+plotly
+pytesseract
+sqlitedict
